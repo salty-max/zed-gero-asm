@@ -1,0 +1,9 @@
+name = "Gero ASM"
+grammar = "gero_asm"
+path_suffixes = ["asm", "gasm", "gtx"]
+comment-tokens = [";"]
+autoclose_before = "])"
+brackets = [
+  { start = "[", end = "]", close = true, newline = false },
+  { start = "(", end = ")", close = true, newline = false },
+]

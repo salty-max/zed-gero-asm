@@ -1,0 +1,21 @@
+id = "gero-asm"
+name = "Gero ASM"
+version = "0.1.0"
+schema_version = 1
+description = "Zed language package for Gero ASM"
+authors = ["Maxime Blanc <max@jellycat.fr>"]
+repository = "https://github.com/salty-max/zed-gero-asm"
+
+[lib]
+
+[grammars.gero_asm]
+repository = "https://github.com/salty-max/tree-sitter-gero-asm"
+rev = "d455de7e6f2905fe996b7feffb299c32ed7691ba"
+
+[language_servers]
+
+[context_servers]
+
+[slash_commands]
+
+[indexed_docs_providers]
